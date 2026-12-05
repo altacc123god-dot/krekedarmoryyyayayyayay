@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "crackedarmor",
+  "version": "${version}",
+  "name": "Cracked Armor",
+  "description": "Worn armor visibly cracks as its durability drops (70% / 45% / 20%). Client-side only.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "mixins": [
+    { "config": "crackedarmor.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
+}
